@@ -1,0 +1,528 @@
+/* ==============================
+   Global Styles
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+}
+
+/* ==============================
+   Hero Section
+============================== */
+
+.hero {
+    width: calc(100% - 40px);
+    max-width: 1500px;
+    min-height: 735px;
+    margin: 20px auto;
+    padding: 75px 70px;
+
+    background-color: #f5f5f5;
+    border-radius: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    overflow: hidden;
+}
+
+/* ==============================
+   Left Content
+============================== */
+
+.hero-content {
+    flex: 1;
+    max-width: 650px;
+}
+
+.hero-subtitle {
+    display: inline-block;
+    margin-bottom: 20px;
+
+    color: #f16a50;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.hero-content h1 {
+    font-size: clamp(42px, 5vw, 86px);
+    line-height: 1.03;
+    font-weight: 800;
+    letter-spacing: -3px;
+    color: #111111;
+}
+
+.hero-content h1 span {
+    color: #f2674d;
+}
+
+.hero-description {
+    max-width: 570px;
+    margin-top: 30px;
+
+    color: #777777;
+    font-size: 21px;
+    line-height: 1.55;
+}
+
+/* ==============================
+   Buttons
+============================== */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 38px;
+}
+
+.btn {
+    min-height: 69px;
+    padding: 0 38px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50px;
+    border: 1px solid transparent;
+
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #080808;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.13);
+}
+
+.btn-secondary {
+    background-color: #ffffff;
+    color: #111111;
+    border-color: #e9e9e9;
+}
+
+.btn-secondary:hover {
+    transform: translateY(-5px);
+    border-color: #111111;
+}
+
+/* ==============================
+   Statistics
+============================== */
+
+.hero-stats {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-top: 60px;
+}
+
+.stat-item h3 {
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.stat-item p {
+    font-size: 16px;
+    color: #777777;
+    white-space: nowrap;
+}
+
+/* ==============================
+   Right Visual
+============================== */
+
+.hero-visual {
+    position: relative;
+    flex: 1;
+    max-width: 600px;
+    min-height: 550px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Image Container */
+.hero-visual {
+    position: relative;
+    flex: 1;
+    max-width: 600px;
+    min-height: 550px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Gray Circle Behind Image */
+.image-card {
+    position: absolute;
+    width: 90%;
+    aspect-ratio: 1;
+    height: auto;
+
+    background-color: #e8e8e8;
+    border-radius: 50%;
+
+    z-index: 0;
+}
+
+/* Main Square Image */
+.hero-image {
+    position: relative;
+    z-index: 1;
+
+    width: 85%;
+    aspect-ratio: 1;
+    height: auto;
+
+    object-fit: cover;
+    border-radius: 40px;
+
+    transform: rotate(5deg);
+    transition: transform 0.5s ease;
+}
+
+/* Straighten Image on Hover */
+.hero-image:hover {
+    transform: rotate(0deg);
+}
+
+/* ==============================
+   Floating Cards
+============================== */
+
+.floating-card {
+    position: absolute;
+    z-index: 2;
+
+    padding: 18px 22px;
+    background-color: #ffffff;
+    border-radius: 20px;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+/* Offer Card */
+
+.offer-card {
+    top: 12%;
+    left: -5%;
+
+    animation: floating 3s ease-in-out infinite;
+}
+
+.offer-card p {
+    font-size: 15px;
+    color: #666666;
+    margin-bottom: 3px;
+}
+
+.offer-card h3 {
+    font-size: 27px;
+    color: #f2674d;
+}
+
+/* Review Card */
+
+.review-card {
+    bottom: 12%;
+    right: -3%;
+
+    animation: floating 3.5s ease-in-out infinite;
+}
+
+.review-stars {
+    color: #e9a526;
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.review-card p {
+    font-size: 15px;
+    color: #666666;
+    white-space: nowrap;
+}
+
+/* ==============================
+   Floating Animation
+============================== */
+
+@keyframes floating {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+
+/* Tablets */
+
+@media (max-width: 1024px) {
+
+    .hero {
+        padding: 60px 40px;
+        gap: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+    .hero-description {
+        font-size: 17px;
+    }
+
+    .hero-visual {
+        min-height: 450px;
+    }
+
+    .hero-image {
+        height: 360px;
+    }
+
+    .hero-stats {
+        gap: 25px;
+    }
+
+    .stat-item h3 {
+        font-size: 28px;
+    }
+
+    .btn {
+        padding: 0 25px;
+        min-height: 60px;
+        font-size: 15px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .hero {
+        width: calc(100% - 24px);
+        margin: 12px auto;
+        padding: 45px 25px;
+
+        flex-direction: column;
+        align-items: stretch;
+        gap: 35px;
+
+        border-radius: 28px;
+    }
+
+    /* Content First */
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-subtitle {
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(40px, 9vw, 58px);
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+        margin-top: 20px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 28px;
+    }
+
+    .btn {
+        min-height: 55px;
+        padding: 0 25px;
+        font-size: 14px;
+    }
+
+    /* Statistics */
+
+    .hero-stats {
+        gap: 20px;
+        justify-content: space-between;
+        margin-top: 40px;
+    }
+
+    .stat-item h3 {
+        font-size: 26px;
+    }
+
+    .stat-item p {
+        font-size: 12px;
+    }
+
+    /* Image Below Content */
+
+    .hero-visual {
+        width: 100%;
+        min-height: 380px;
+        position: relative;
+        overflow: visible;
+    }
+
+    .image-card {
+        display: block;
+        position: absolute;
+
+        width: 90%;
+        aspect-ratio: 1;
+        height: auto;
+
+        background-color: #e2e2e2;
+        border-radius: 50%;
+
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        z-index: 0;
+    }
+
+    .hero-image {
+        position: relative;
+        z-index: 1;
+
+        width: 85%;
+        height: auto;
+        aspect-ratio: 1;
+
+        transform: rotate(5deg);
+    }
+
+    .hero-image:hover {
+        transform: rotate(0deg);
+    }
+
+    /* Floating Cards */
+
+    .floating-card {
+        padding: 13px 16px;
+        border-radius: 15px;
+    }
+
+    .offer-card {
+        top: 8%;
+        left: -2%;
+    }
+
+    .offer-card p {
+        font-size: 12px;
+    }
+
+    .offer-card h3 {
+        font-size: 21px;
+    }
+
+    .review-card {
+        bottom: 7%;
+        right: -2%;
+    }
+
+    .review-stars {
+        font-size: 16px;
+    }
+
+    .review-card p {
+        font-size: 11px;
+    }
+
+}
+
+/* Small Mobile */
+
+@media (max-width: 400px) {
+
+    .hero {
+        padding: 35px 18px;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .hero-stats {
+        gap: 12px;
+    }
+
+    .stat-item h3 {
+        font-size: 23px;
+    }
+
+    .hero-visual {
+        min-height: 310px;
+    }
+
+    .hero-image {
+        height: 250px;
+    }
+
+}
+
+/* ==============================
+   Accessibility
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .floating-card {
+        animation: none;
+    }
+
+    .hero-image,
+    .btn {
+        transition: none;
+    }
+
+}
