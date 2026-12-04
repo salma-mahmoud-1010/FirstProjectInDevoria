@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +12,46 @@
     <!-- CSS File -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+    <!-- Navbar -->
+    <section class="nav">
+
+        <!-- Logo -->
+        <div class="nav-logo">
+            <div class="logo-icon">T</div>
+            <span>Techora</span>
+        </div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#" class="active">Watches</a></li>
+            <li><a href="#">Audio</a></li>
+            <li><a href="#">Checkout</a></li>
+        </ul>
+
+        <!-- Navigation Actions -->
+        <div class="nav-actions">
+
+            <button class="nav-icon" aria-label="Search">
+                <span class="material-symbols-outlined">search</span>
+            </button>
+
+            <button class="nav-icon" aria-label="Shopping bag">
+                <span class="material-symbols-outlined">shopping_bag</span>
+            </button>
+
+            <!-- Mobile Menu Button -->
+            <button class="nav-icon menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+
+        </div>
+
+    </section>
 
     <section class="hero">
 
@@ -65,11 +104,7 @@
 
             <div class="image-card"></div>
 
-            <img
-                src="images/watch.jpeg"
-                alt="Smart Watch"
-                class="hero-image"
-            >
+            <img src="images/watch.jpeg" alt="Smart Watch" class="hero-image">
 
             <!-- Limited Offer -->
             <div class="floating-card offer-card">
@@ -91,6 +126,7 @@
         </div>
 
     </section>
-
+    <script src="main.js"></script>
 </body>
+
 </html>
