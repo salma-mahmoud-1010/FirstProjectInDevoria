@@ -15,43 +15,74 @@
 
 <body>
 
-    <!-- Navbar -->
-    <section class="nav">
+  
+<!-- Navbar Section -->
+<section class="nav" id="mainNavbar">
 
-        <!-- Logo -->
-        <div class="nav-logo">
-            <div class="logo-icon">T</div>
-            <span>Techora</span>
-        </div>
+    <!-- Logo -->
+    <div class="nav-logo" id="navLogo">
+        <div class="logo-icon" id="logoIcon">T</div>
+        <span>Techora</span>
+    </div>
 
-        <!-- Navigation Links -->
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#" class="active">Home</a></li>
-            <li><a href="#">Shop</a></li>
-            <li><a href="#" class="active">Watches</a></li>
-            <li><a href="#">Audio</a></li>
-            <li><a href="#">Checkout</a></li>
-        </ul>
+    <!-- Navigation Links -->
+    <ul class="nav-links" id="navLinks">
 
-        <!-- Navigation Actions -->
-        <div class="nav-actions">
+        <li>
+            <a href="#" class="active" id="navHome">Home</a>
+        </li>
 
-            <button class="nav-icon" aria-label="Search">
-                <span class="material-symbols-outlined">search</span>
-            </button>
+        <li>
+            <a href="#" id="navShop">Shop</a>
+        </li>
 
-            <button class="nav-icon" aria-label="Shopping bag">
-                <span class="material-symbols-outlined">shopping_bag</span>
-            </button>
+        <li>
+            <a href="#" id="navWatches">Watches</a>
+        </li>
 
-            <!-- Mobile Menu Button -->
-            <button class="nav-icon menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
-                <span class="material-symbols-outlined">menu</span>
-            </button>
+        <li>
+            <a href="#" id="navAudio">Audio</a>
+        </li>
 
-        </div>
+        <li>
+            <a href="#" id="navCheckout">Checkout</a>
+        </li>
 
-    </section>
+    </ul>
+
+    <!-- Navigation Actions -->
+    <div class="nav-actions" id="navActions">
+
+        <!-- Search Icon -->
+        <button class="nav-icon" id="navSearch" aria-label="Search">
+            <span class="material-symbols-outlined">
+                search
+            </span>
+        </button>
+
+        <!-- Shopping Bag Icon -->
+        <button class="nav-icon" id="navCart" aria-label="Shopping bag">
+            <span class="material-symbols-outlined">
+                shopping_bag
+            </span>
+        </button>
+
+        <!-- Mobile Menu Icon -->
+        <button
+            class="nav-icon menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle menu"
+            aria-expanded="false">
+
+            <span class="material-symbols-outlined">
+                menu
+            </span>
+
+        </button>
+
+    </div>
+
+</section>
 
     <section class="hero">
 
@@ -121,6 +152,62 @@
 
                 <p>Loved by 5,000+ customers</p>
 
+            </div>
+
+        </div>
+
+    </section>
+
+    
+    <!-- =========================
+     Promotional Cards
+========================= -->
+
+    <section class="promotions">
+
+        <div class="promo-card watch-promo">
+
+            <div class="promo-content">
+                <span class="section-label">BEST DEAL</span>
+
+                <h2>Edge-to-edge<br>screens</h2>
+
+                <p>
+                    Full-screen smart watches with
+                    all-day battery.
+                </p>
+
+                <a href="#" class="promo-btn dark-btn">
+                    Shop watches
+                </a>
+            </div>
+
+            <div class="promo-image">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Smart Watch">
+            </div>
+
+        </div>
+
+
+        <div class="promo-card audio-promo">
+
+            <div class="promo-content">
+                <span class="section-label">NEW ARRIVAL</span>
+
+                <h2>Sound that moves<br>you</h2>
+
+                <p>
+                    Wireless earbuds and
+                    headphones with deep bass.
+                </p>
+
+                <a href="#" class="promo-btn light-btn">
+                    Shop audio
+                </a>
+            </div>
+
+            <div class="promo-image">
+                <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=700" alt="Wireless Earbuds">
             </div>
 
         </div>
