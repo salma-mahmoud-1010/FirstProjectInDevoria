@@ -1715,4 +1715,77 @@ img {
     }
 }
 
+/* =========================
+   How Ordering Works
+========================= */
+
+.ordering {
+    padding-bottom: 80px;
+}
+
+.ordering-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.ordering-heading h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.ordering-heading p {
+    color: var(--gray);
+    font-size: 17px;
+}
+
+.steps-list {
+    display: flex;
+    gap: 25px;
+}
+
+.step-card {
+    flex: 1;
+    min-width: 0;
+
+    padding: 28px;
+
+    background: #f5f5f5;
+    border-radius: 22px;
+
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+}
+
+.step-number {
+    display: block;
+
+    color: #d6d6d8;
+    font-size: 36px;
+    font-weight: 800;
+
+    margin-bottom: 14px;
+
+    transition: color 0.3s ease;
+}
+
+.step-card:hover .step-number {
+    color: var(--orange);
+}
+
+.step-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.step-card p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
 /* This website developed by salma with chat gpt!! */
