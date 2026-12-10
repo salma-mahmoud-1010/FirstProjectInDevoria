@@ -1788,4 +1788,88 @@ img {
     line-height: 1.6;
 }
 
+/* =========================
+   Newsletter
+========================= */
+
+.newsletter {
+    min-height: 195px;
+    margin-bottom: 75px;
+
+    padding: 40px 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+
+    background: var(--black);
+    color: white;
+
+    border-radius: 25px;
+}
+
+.newsletter-content {
+    flex: 1;
+}
+
+.newsletter-content h2 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.newsletter-content p {
+    max-width: 370px;
+    color: #bcbcbc;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.newsletter-form {
+    flex: 0 1 420px;
+    min-height: 58px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 5px;
+
+    background: white;
+    border-radius: 40px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 0 18px;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-size: 14px;
+}
+
+.newsletter-form button {
+    min-width: 85px;
+    min-height: 46px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: var(--black);
+    color: white;
+
+    font-weight: 700;
+    cursor: pointer;
+
+    transition: background 0.3s ease;
+}
+
+.newsletter-form button:hover {
+    background: var(--orange);
+}
+
 /* This website developed by salma with chat gpt!! */
