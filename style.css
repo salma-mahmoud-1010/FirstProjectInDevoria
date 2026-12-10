@@ -2304,5 +2304,17 @@ img {
 
 }
 
+/* Add to Cart - Responsive */
+
+@media (max-width: 480px) {
+
+    .featured-add-cart {
+        font-size: 11px;
+        padding: 0 8px;
+        min-height: 36px;
+        letter-spacing: -0.3px;
+    }
+
+}
 
 /* This website developed by salma with chat gpt!! */
