@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Techora | Product Details</title>
+
+    <!-- START: Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- END: Fonts & Icons -->
+
+    <link rel="stylesheet" href="style/style-shop.css">
+
+</head>
+
+<body>
+
+    <!-- START: Product Navbar -->
+    <section class="nav" id="mainNavbar">
+
+        <div class="nav-logo" id="navLogo">
+            <div class="logo-icon" id="logoIcon">T</div>
+            <span>Techora</span>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="index.html" id="navHome">Home</a></li>
+
+            <li><a href="shop.html" class="active" id="navShop">Shop</a></li>
+
+            <li><a href="shop.html?category=Watches" id="navWatches">Watches</a></li>
+
+            <li><a href="shop.html?category=Audio" id="navAudio">Audio</a></li>
+
+            <li><a href="checkout.html" id="navCheckout">Checkout</a></li>
+
+        </ul>
+
+        <div class="nav-actions" id="navActions">
+
+            <button class="nav-icon" id="navSearch" aria-label="Search">
+                <span class="material-symbols-outlined">search</span>
+            </button>
+
+            <button class="nav-icon" id="navCart" aria-label="Shopping bag">
+                <span class="material-symbols-outlined">shopping_bag</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+
+            <button class="nav-icon menu-toggle" id="menuToggle"
+                aria-label="Toggle menu" aria-expanded="false">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+
+        </div>
+
+    </section>
+    <!-- END: Product Navbar -->
+
+
+    <!-- START: Product Details -->
+    <main class="product-details-page">
+
+        <div class="section-container">
+
+            <a href="shop.html" class="back-to-shop">
+                <span class="material-icons">arrow_back</span>
+                Back to Shop
+            </a>
+
+            <div class="product-details" id="productDetails">
+
+                <!-- Product data is inserted dynamically from the URL. -->
+
+                <div class="details-image">
+                    <img id="detailsImage" src="" alt="Product">
+                </div>
+
+                <div class="details-content">
+
+                    <span class="details-category" id="detailsCategory"></span>
+
+                    <h1 id="detailsName">Loading product...</h1>
+
+                    <div class="details-rating">
+
+                        <span class="material-icons">star</span>
+
+                        <span id="detailsRate"></span>
+
+                        <span id="detailsReviews"></span>
+
+                    </div>
+
+                    <p class="details-price" id="detailsPrice"></p>
+
+                    <p class="details-description">
+                        Discover the perfect combination of quality,
+                        design and everyday performance with Techora.
+                        A smart choice for your everyday needs.
+                    </p>
+
+                    <div class="details-actions">
+
+                        <button class="details-add-cart" id="detailsAddCart">
+                            Add to Cart
+                        </button>
+
+                        <a href="shop.html" class="details-back-button">
+                            Continue Shopping
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- START: Invalid Product Message -->
+            <div class="invalid-product" id="invalidProduct">
+
+                <span class="material-icons">inventory_2</span>
+
+                <h2>Product not found</h2>
+
+                <p>Please return to the shop and select a product.</p>
+
+                <a href="shop.html">Back to Shop</a>
+
+            </div>
+            <!-- END: Invalid Product Message -->
+
+        </div>
+
+    </main>
+    <!-- END: Product Details -->
+
+
+    <!-- START: Product Footer -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    <div class="logo-icon">T</div>
+                    <span>Techora</span>
+                </div>
+
+                <p>
+                    Smart gadgets for everyday life.
+                    A demo store built with plain HTML,
+                    CSS and a little JavaScript.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+                <h4>Shop</h4>
+                <a href="shop.html?category=Watches">Watches</a>
+                <a href="shop.html?category=Audio">Audio</a>
+                <a href="shop.html?category=Phones">Phones</a>
+                <a href="shop.html?category=Accessories">Accessories</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Pages</h4>
+                <a href="index.html">Home</a>
+                <a href="shop.html">All products</a>
+                <a href="checkout.html">Checkout</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Support</h4>
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Techora. Student project, not a real store.</p>
+            <span>Photos from Unsplash</span>
+        </div>
+
+    </footer>
+    <!-- END: Product Footer -->
+
+
+    <!-- START: Product JavaScript -->
+    <script src="js/shop.js"></script>
+    <!-- END: Product JavaScript -->
+
+</body>
+</html>
+

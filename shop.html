@@ -1,0 +1,1031 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techora | Shop</title>
+
+    <!-- START: Fonts & Material Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- END: Fonts & Material Icons -->
+
+    <link rel="stylesheet" href="style/style-shop.css">
+</head>
+
+<body>
+
+    <!-- START: Navbar Section -->
+    <section class="nav" id="mainNavbar">
+
+        <div class="nav-logo" id="navLogo">
+            <div class="logo-icon" id="logoIcon">T</div>
+            <span>Techora</span>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="index.html" id="navHome">Home</a></li>
+
+            <li><a href="shop.html" class="active" id="navShop">Shop</a></li>
+
+            <li><a href="shop.html?category=Watches" id="navWatches">Watches</a></li>
+
+            <li><a href="shop.html?category=Audio" id="navAudio">Audio</a></li>
+
+            <li><a href="checkout.html" id="navCheckout">Checkout</a></li>
+
+        </ul>
+
+        <div class="nav-actions" id="navActions">
+
+            <button class="nav-icon" id="navSearch" aria-label="Search">
+                <span class="material-symbols-outlined">search</span>
+            </button>
+
+            <button class="nav-icon" id="navCart" aria-label="Shopping bag">
+                <span class="material-symbols-outlined">shopping_bag</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+
+            <button class="nav-icon menu-toggle" id="menuToggle"
+                aria-label="Toggle menu" aria-expanded="false">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+
+        </div>
+
+    </section>
+    <!-- END: Navbar Section -->
+
+
+    <!-- START: Hero Section -->
+    <section class="hero">
+
+        <div class="hero-image">
+            <h1>Shop</h1>
+        </div>
+
+    </section>
+    <!-- END: Hero Section -->
+
+
+    <!-- START: Shop Section -->
+    <section class="shop-section">
+
+        <div class="section-container">
+
+            <!-- START: Shop Header -->
+            <div class="shop-panel">
+
+                <div class="shop-heading">
+                    <h2>Give all you need</h2>
+                </div>
+
+                <div class="search-wrapper">
+
+                    <span class="material-icons">search</span>
+
+                    <input type="search"
+                        id="searchInput"
+                        placeholder="Search products..."
+                        autocomplete="off">
+
+                </div>
+
+            </div>
+            <!-- END: Shop Header -->
+
+
+            <!-- START: Shop Content -->
+            <div class="shop-content">
+
+                <!-- START: Category Sidebar -->
+                <aside class="shop-sidebar">
+
+                    <div class="sidebar-block">
+
+                        <h3>Category</h3>
+
+                        <div class="category-list" id="categoryList">
+
+                            <button class="category-item active" data-category="all">
+                                <span>All products</span>
+                                <span class="category-count">0</span>
+                            </button>
+
+                            <button class="category-item" data-category="Watches">
+                                <span>Watches</span>
+                                <span class="category-count">0</span>
+                            </button>
+
+                            <button class="category-item" data-category="Audio">
+                                <span>Audio</span>
+                                <span class="category-count">0</span>
+                            </button>
+
+                            <button class="category-item" data-category="Phones">
+                                <span>Phones</span>
+                                <span class="category-count">0</span>
+                            </button>
+
+                            <button class="category-item" data-category="Cameras">
+                                <span>Cameras</span>
+                                <span class="category-count">0</span>
+                            </button>
+
+                            <button class="category-item" data-category="Accessories">
+                                <span>Accessories</span>
+                                <span class="category-count">0</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- START: Price Filter -->
+                    <div class="sidebar-block price-block">
+
+                        <div class="price-heading">
+                            <h3>Max price</h3>
+                            <span id="priceValue">$900</span>
+                        </div>
+
+                        <input type="range"
+                            id="priceRange"
+                            min="20"
+                            max="900"
+                            value="900"
+                            step="1">
+
+                        <div class="price-labels">
+                            <span>$20</span>
+                            <span>$900</span>
+                        </div>
+
+                    </div>
+                    <!-- END: Price Filter -->
+
+                </aside>
+                <!-- END: Category Sidebar -->
+
+
+                <!-- START: Products Area -->
+                <main class="products-area">
+
+                    <!-- START: Products Toolbar -->
+                    <div class="products-toolbar">
+
+                        <p id="productsCount">Showing 23 products</p>
+
+                        <div class="sort-wrapper">
+
+                            <label for="sortSelect">Sort:</label>
+
+                            <select id="sortSelect">
+                                <option value="featured">Featured</option>
+                                <option value="rating">Rating</option>
+                                <option value="reviews">Reviews</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                            </select>
+
+                            <span class="material-icons">expand_more</span>
+
+                        </div>
+
+                    </div>
+                    <!-- END: Products Toolbar -->
+
+
+                    <!-- START: Products List -->
+                    <div class="products-grid" id="productsGrid">
+
+
+                        <!-- START: Watches -->
+
+                        <article class="product-card"
+                            data-name="Pulse Ultra Smartwatch"
+                            data-image="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600"
+                            data-price="199" data-category="Watches"
+                            data-rate="4.9" data-reviews="142">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600" alt="Pulse Ultra Smartwatch">
+                                <span class="product-label new-label">New</span>
+                                <span class="product-category">Watches</span>
+                            </div>
+
+                            <h3>Pulse Ultra Smartwatch</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.9</span>
+                                    <span class="reviews">(142 reviews)</span>
+                                </div>
+                                <span class="product-price">$199</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Pulse Active Band"
+                            data-image="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600"
+                            data-price="149" data-category="Watches"
+                            data-rate="4.7" data-reviews="86">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600" alt="Pulse Active Band">
+                                <span class="product-category">Watches</span>
+                            </div>
+
+                            <h3>Pulse Active Band</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.7</span>
+                                    <span class="reviews">(86 reviews)</span>
+                                </div>
+                                <span class="product-price">$149</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Pulse Sport Edition"
+                            data-image="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600"
+                            data-price="129" data-category="Watches"
+                            data-rate="4.6" data-reviews="180">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600" alt="Pulse Sport Edition">
+                                <span class="product-category">Watches</span>
+                            </div>
+
+                            <h3>Pulse Sport Edition</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.6</span>
+                                    <span class="reviews">(180 reviews)</span>
+                                </div>
+                                <span class="product-price">$129</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Aura Minimal Watch"
+                            data-image="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+                            data-price="119" data-category="Watches"
+                            data-rate="4.5" data-reviews="420">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Aura Minimal Watch">
+                                <span class="product-label new-label">New</span>
+                                <span class="product-category">Watches</span>
+                            </div>
+
+                            <h3>Aura Minimal Watch</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.5</span>
+                                    <span class="reviews">(420 reviews)</span>
+                                </div>
+                                <span class="product-price">$119</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Pulse Rugged"
+                            data-image="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=600"
+                            data-price="169" data-category="Watches"
+                            data-rate="4.8" data-reviews="780">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=600" alt="Pulse Rugged">
+                                <span class="product-category">Watches</span>
+                            </div>
+
+                            <h3>Pulse Rugged</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.8</span>
+                                    <span class="reviews">(780 reviews)</span>
+                                </div>
+                                <span class="product-price">$169</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+                        <!-- END: Watches -->
+
+
+                        <!-- START: Audio -->
+
+                        <article class="product-card"
+                            data-name="Studio Pro Headphones"
+                            data-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                            data-price="89" data-category="Audio"
+                            data-rate="4.7" data-reviews="160">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600" alt="Studio Pro Headphones">
+                                <span class="product-category">Audio</span>
+                            </div>
+
+                            <h3>Studio Pro Headphones</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.7</span>
+                                    <span class="reviews">(160 reviews)</span>
+                                </div>
+                                <span class="product-price">$89</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Silence ANC Max"
+                            data-image="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600"
+                            data-price="249" data-category="Audio"
+                            data-rate="4.9" data-reviews="230">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600" alt="Silence ANC Max">
+                                <span class="product-label hot-label">Hot</span>
+                                <span class="product-category">Audio</span>
+                            </div>
+
+                            <h3>Silence ANC Max</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.9</span>
+                                    <span class="reviews">(230 reviews)</span>
+                                </div>
+                                <span class="product-price">$249</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Aero Max Wireless"
+                            data-image="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600"
+                            data-price="279" data-category="Audio"
+                            data-rate="4.8" data-reviews="210">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600" alt="Aero Max Wireless">
+                                <span class="product-category">Audio</span>
+                            </div>
+
+                            <h3>Aero Max Wireless</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.8</span>
+                                    <span class="reviews">(210 reviews)</span>
+                                </div>
+                                <span class="product-price">$279</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Nordic On-Ear"
+                            data-image="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600"
+                            data-price="59" data-category="Audio"
+                            data-rate="4.6" data-reviews="110">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600" alt="Nordic On-Ear">
+                                <span class="product-category">Audio</span>
+                            </div>
+
+                            <h3>Nordic On-Ear</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.6</span>
+                                    <span class="reviews">(110 reviews)</span>
+                                </div>
+                                <span class="product-price">$59</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Buds Air Pro"
+                            data-image="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600"
+                            data-price="129" data-category="Audio"
+                            data-rate="4.8" data-reviews="320">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600" alt="Buds Air Pro">
+                                <span class="product-label hot-label">Hot</span>
+                                <span class="product-category">Audio</span>
+                            </div>
+
+                            <h3>Buds Air Pro</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.8</span>
+                                    <span class="reviews">(320 reviews)</span>
+                                </div>
+                                <span class="product-price">$129</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Buds Duo"
+                            data-image="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600"
+                            data-price="99" data-category="Audio"
+                            data-rate="4.6" data-reviews="95">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600" alt="Buds Duo">
+                                <span class="product-category">Audio</span>
+                            </div>
+
+                            <h3>Buds Duo</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.6</span>
+                                    <span class="reviews">(95 reviews)</span>
+                                </div>
+                                <span class="product-price">$99</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Buds Neon"
+                            data-image="https://images.unsplash.com/photo-1608156639585-b3a032ef9689?w=600"
+                            data-price="59" data-category="Audio"
+                            data-rate="4.3" data-reviews="140">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1608156639585-b3a032ef9689?w=600" alt="Buds Neon">
+                                <span class="product-label sale-label">Sale</span>
+                                <span class="product-category">Audio</span>
+                            </div>
+
+                            <h3>Buds Neon</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.3</span>
+                                    <span class="reviews">(140 reviews)</span>
+                                </div>
+                                <span class="product-price">$59</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Boom Portable Speaker"
+                            data-image="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600"
+                            data-price="79" data-category="Audio"
+                            data-rate="4.7" data-reviews="58">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600" alt="Boom Portable Speaker">
+                                <span class="product-label hot-label">Hot</span>
+                                <span class="product-category">Audio</span>
+                            </div>
+
+                            <h3>Boom Portable Speaker</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.7</span>
+                                    <span class="reviews">(58 reviews)</span>
+                                </div>
+                                <span class="product-price">$79</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Home Hub Speaker"
+                            data-image="https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600"
+                            data-price="69" data-category="Audio"
+                            data-rate="4.5" data-reviews="90">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600" alt="Home Hub Speaker">
+                                <span class="product-category">Audio</span>
+                            </div>
+
+                            <h3>Home Hub Speaker</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.5</span>
+                                    <span class="reviews">(90 reviews)</span>
+                                </div>
+                                <span class="product-price">$69</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+                        <!-- END: Audio -->
+
+
+                        <!-- START: Phones -->
+
+                        <article class="product-card"
+                            data-name="Nova Ultra 5G"
+                            data-image="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+                            data-price="899" data-category="Phones"
+                            data-rate="4.8" data-reviews="210">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="Nova Ultra 5G">
+                                <span class="product-label hot-label">Hot</span>
+                                <span class="product-category">Phones</span>
+                            </div>
+
+                            <h3>Nova Ultra 5G</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.8</span>
+                                    <span class="reviews">(210 reviews)</span>
+                                </div>
+                                <span class="product-price">$899</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Nova X Smartphone"
+                            data-image="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600"
+                            data-price="699" data-category="Phones"
+                            data-rate="4.7" data-reviews="150">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600" alt="Nova X Smartphone">
+                                <span class="product-category">Phones</span>
+                            </div>
+
+                            <h3>Nova X Smartphone</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.7</span>
+                                    <span class="reviews">(150 reviews)</span>
+                                </div>
+                                <span class="product-price">$699</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Nova Lite"
+                            data-image="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600"
+                            data-price="399" data-category="Phones"
+                            data-rate="4.5" data-reviews="80">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600" alt="Nova Lite">
+                                <span class="product-category">Phones</span>
+                            </div>
+
+                            <h3>Nova Lite</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.5</span>
+                                    <span class="reviews">(80 reviews)</span>
+                                </div>
+                                <span class="product-price">$399</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+                        <!-- END: Phones -->
+
+
+                        <!-- START: Cameras -->
+
+                        <article class="product-card"
+                            data-name="Snap Instant Camera"
+                            data-image="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600"
+                            data-price="99" data-category="Cameras"
+                            data-rate="4.6" data-reviews="720">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600" alt="Snap Instant Camera">
+                                <span class="product-category">Cameras</span>
+                            </div>
+
+                            <h3>Snap Instant Camera</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.6</span>
+                                    <span class="reviews">(720 reviews)</span>
+                                </div>
+                                <span class="product-price">$99</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Vision Mirrorless"
+                            data-image="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600"
+                            data-price="549" data-category="Cameras"
+                            data-rate="4.9" data-reviews="460">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600" alt="Vision Mirrorless">
+                                <span class="product-label hot-label">Hot</span>
+                                <span class="product-category">Cameras</span>
+                            </div>
+
+                            <h3>Vision Mirrorless</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.9</span>
+                                    <span class="reviews">(460 reviews)</span>
+                                </div>
+                                <span class="product-price">$549</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+                        <!-- END: Cameras -->
+
+
+                        <!-- START: Accessories -->
+
+                        <article class="product-card"
+                            data-name="Fast Charger 65W"
+                            data-image="https://images.unsplash.com/photo-1609592806596-b43bada4b6e5?w=600"
+                            data-price="29" data-category="Accessories"
+                            data-rate="4.7" data-reviews="320">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1609592806596-b43bada4b6e5?w=600" alt="Fast Charger 65W">
+                                <span class="product-label sale-label">Sale</span>
+                                <span class="product-category">Accessories</span>
+                            </div>
+
+                            <h3>Fast Charger 65W</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.7</span>
+                                    <span class="reviews">(320 reviews)</span>
+                                </div>
+                                <span class="product-price">$29</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Slim Wireless Keyboard"
+                            data-image="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600"
+                            data-price="49" data-category="Accessories"
+                            data-rate="4.5" data-reviews="50">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600" alt="Slim Wireless Keyboard">
+                                <span class="product-category">Accessories</span>
+                            </div>
+
+                            <h3>Slim Wireless Keyboard</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.5</span>
+                                    <span class="reviews">(50 reviews)</span>
+                                </div>
+                                <span class="product-price">$49</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Retro Mechanical Keyboard"
+                            data-image="https://images.unsplash.com/photo-1595225476474-87563907a212?w=600"
+                            data-price="89" data-category="Accessories"
+                            data-rate="4.8" data-reviews="350">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?w=600" alt="Retro Mechanical Keyboard">
+                                <span class="product-label new-label">New</span>
+                                <span class="product-category">Accessories</span>
+                            </div>
+
+                            <h3>Retro Mechanical Keyboard</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.8</span>
+                                    <span class="reviews">(350 reviews)</span>
+                                </div>
+                                <span class="product-price">$89</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+
+                        <article class="product-card"
+                            data-name="Glide Wireless Mouse"
+                            data-image="https://images.unsplash.com/photo-1527814050087-3793815479db?w=600"
+                            data-price="25" data-category="Accessories"
+                            data-rate="4.4" data-reviews="110">
+
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=600" alt="Glide Wireless Mouse">
+                                <span class="product-category">Accessories</span>
+                            </div>
+
+                            <h3>Glide Wireless Mouse</h3>
+
+                            <div class="product-info">
+                                <div class="rating">
+                                    <span class="material-icons">star</span>
+                                    <span>4.4</span>
+                                    <span class="reviews">(110 reviews)</span>
+                                </div>
+                                <span class="product-price">$25</span>
+                            </div>
+
+                            <div class="product-buttons">
+                                <button class="add-cart">Add to Cart</button>
+                                <button class="view-button">View</button>
+                            </div>
+
+                        </article>
+
+                        <!-- END: Accessories -->
+
+                    </div>
+                    <!-- END: Products List -->
+
+
+                    <!-- START: Empty State -->
+                    <div class="empty-state" id="emptyState">
+
+                        <span class="material-icons">search_off</span>
+
+                        <h3>No products found</h3>
+
+                        <p>Try changing your search or filters.</p>
+
+                        <button id="resetFilters">Reset filters</button>
+
+                    </div>
+                    <!-- END: Empty State -->
+
+                </main>
+                <!-- END: Products Area -->
+
+            </div>
+            <!-- END: Shop Content -->
+
+        </div>
+
+    </section>
+    <!-- END: Shop Section -->
+
+
+    <!-- START: Footer -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    <div class="logo-icon">T</div>
+                    <span>Techora</span>
+                </div>
+
+                <p>
+                    Smart gadgets for everyday life.
+                    A demo store built with plain HTML,
+                    CSS and a little JavaScript.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Shop</h4>
+
+                <a href="shop.html?category=Watches">Watches</a>
+                <a href="shop.html?category=Audio">Audio</a>
+                <a href="shop.html?category=Phones">Phones</a>
+                <a href="shop.html?category=Accessories">Accessories</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Pages</h4>
+
+                <a href="index.html">Home</a>
+                <a href="shop.html">All products</a>
+                <a href="checkout.html">Checkout</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Support</h4>
+
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Techora. Student project, not a real store.</p>
+
+            <span>Photos from Unsplash</span>
+
+        </div>
+
+    </footer>
+    <!-- END: Footer -->
+
+
+    <!-- START: JavaScript -->
+    <script src="js/shop.js"></script>
+    <!-- END: JavaScript -->
+
+</body>
+</html>
